@@ -60,6 +60,48 @@ Finally, verify the new endpoint is working by trying it out by going to the `/d
 🚀 Congratulations, through the exercise, you haven't only used copilot to generate code but also done it in an interactive and fun way! You can use GitHub Copilot to not only generate code, but write documentation, test your applications and more.
 
 
+# Getting Started
+
+## Prerequisites
+
+- Docker (recommended for dev container)
+- [VS Code](https://code.visualstudio.com/) with the "Dev Containers" extension, or use [GitHub Codespaces](https://codespaces.new/MicrosoftDocs/mslearn-advanced-copilot)
+- Alternatively, Python 3.10+ and pip
+
+## Running in a Dev Container
+
+1. Open the project in VS Code.
+2. When prompted, reopen in the dev container.
+3. The container will automatically install dependencies and start the FastAPI server.
+
+## Running Locally (without container)
+
+1. Install dependencies:
+    ```sh
+    python3 -m venv .venv
+    source .venv/bin/activate
+    pip install -r requirements.txt
+    ```
+2. Start the FastAPI server:
+    ```sh
+    uvicorn main:app --reload
+    ```
+3. Open [http://localhost:8000/docs](http://localhost:8000/docs) in your browser to view the API documentation.
+
+## Running Tests
+
+To run unit tests:
+```sh
+pytest
+```
+
+## API Endpoints
+
+- `/countries`: List all countries
+- `/countries/{country}`: List cities in a country
+- `/countries/{country}/{city}/{month}`: Get monthly weather averages
+
+For more details, see the interactive docs at `/docs`.
 
 # Legal Notices
 
